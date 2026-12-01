@@ -19,6 +19,7 @@ Mohammad Samkari's Claude plugins marketplace.
 | `loom` | `/plugin install loom@samkari-plugins` | [loom](https://github.com/msamkari/loom) |
 | `relay` | `/plugin install relay@samkari-plugins` | [relay](https://github.com/msamkari/relay) |
 | `keyframe-kit` | `/plugin install keyframe-kit@samkari-plugins` | [keyframe-kit](https://github.com/msamkari/keyframe-kit) |
+| `secondlook` | `/plugin install secondlook@samkari-plugins` | [secondlook](https://github.com/msamkari/secondlook) |
 
 ## Adding a plugin
 
