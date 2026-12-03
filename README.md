@@ -20,6 +20,7 @@ Mohammad Samkari's Claude plugins marketplace.
 | `relay` | `/plugin install relay@samkari-plugins` | [relay](https://github.com/msamkari/relay) |
 | `keyframe-kit` | `/plugin install keyframe-kit@samkari-plugins` | [keyframe-kit](https://github.com/msamkari/keyframe-kit) |
 | `secondlook` | `/plugin install secondlook@samkari-plugins` | [secondlook](https://github.com/msamkari/secondlook) |
+| `scene-director` | `/plugin install scene-director@samkari-plugins` | [scene-director](https://github.com/msamkari/scene-director) |
 
 ## Adding a plugin
 

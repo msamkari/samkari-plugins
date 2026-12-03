@@ -100,6 +100,14 @@
         "url": "https://github.com/msamkari/secondlook.git"
       },
       "description": "A recurring, read-only second pair of eyes for any project: a config-driven reviewer that checks expiring facts, derived-file drift, rule slips, waste, pipeline gaps and quality, and writes one ranked proposals report. It never applies, publishes or spends."
+    },
+    {
+      "name": "scene-director",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/msamkari/scene-director.git"
+      },
+      "description": "Plan the direction of each scene in a short video and measure the seconds of a rendered video where nothing moves. Needs python, numpy and ffmpeg (documented)."
     }
   ]
 }
